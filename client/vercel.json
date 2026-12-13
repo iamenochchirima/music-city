@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/media/images/:path*",
-      "destination": "https://server-production-d758.up.railway.app/api/v1/images/:path*"
+      "destination": "https://music-api.kasitek.co.za/api/v1/images/:path*"
     },
     {
       "source": "/((?!_vercel/insights|[a-f0-9]{16}/).*)",
